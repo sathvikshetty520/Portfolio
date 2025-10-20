@@ -1,0 +1,211 @@
+ <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+     background-color: #f0f4f8;
+      color: #333;
+
+     }
+      section {
+      padding: 100px 5%;
+     min-height: 100vh;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #222;
+      color: white;
+      z-index: 1000;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 1em;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 1em;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+    }
+    section {
+      padding: 80px 20px;
+      min-height: 100vh;
+    }
+    .home {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3em;              /* Adds space between columns */
+     padding: 100px 5%;
+      background: #f0f0f0;
+    }
+    .home .text {
+      flex: 3;
+      padding-right: 2em;
+    }
+    .home img {
+      flex: 1;
+      height: 300px;           /* Match the text-box height */
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .text-box {
+      background-color: #dbeafe; /* Soft blue background */
+      padding: 2em;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+     min-height: 300px
+    }
+
+    .about, .projects, .achievements, .contact {
+      background: #fff;
+    }
+    .profile-block {
+      display: flex;
+      gap: 2em;
+      align-items: flex-start;
+       margin-bottom: 4em; 
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* Exactly 3 columns */
+      gap: 1.5em;
+      margin-top: 2em;
+
+    }
+    .skills-grid div {
+        background: #eee;
+      padding: 1em;
+      text-align: center;
+      border-radius: 8px;
+     }
+     .profile-image-wrapper {
+  position: relative;
+
+}
+
+.decorative-mark {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 20px;
+  height: 20px;
+  background-color: #4CAF50;
+  border-radius: 50%;
+}
+    
+   .project-card {
+  background-color: #e3f2fd; /* Light blue background */
+  border: 1px solid #90caf9; /* Soft blue border */
+  padding: 1em;
+  margin: 1em 0;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+
+   
+    .project-card:hover, .achievement-card:hover {
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+       transform: translateY(-5px);
+
+    }
+
+    .achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 3em; /* Larger than internal padding */
+  padding: 2em 5%;
+}
+
+
+.achievement-card p {
+  margin: 0;
+}
+   .achievement-card {
+  display: flex;
+  align-items: center;
+  gap: 3em;
+  border:  1px solid #63ebef;
+  border-radius: 8px;
+  background:#e3fdf3;
+  padding: 1.5em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.color-band {
+  width: 10px;
+  height: 100%;
+  background: #00e107;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+    .contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.contact-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form button {
+  padding: 0.8em;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #005fa3;
+  transform: scale(1.05);
+}
+  .social-links {
+  margin-top: 3em;
+  padding-top: 2em;
+  border-top: 2px solid #ddd;
+  text-align: center;
+}
+
+.social-links a {
+  display: block;
+  margin: 0.5em 0;
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+  </style>

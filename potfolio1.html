@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+ <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <div class="text">
+     <div class="text-box">
+     <h1>Welcome to My Portfolio</h1>
+     <p>Discover my journey and creations.</p>
+     <button onclick="document.getElementById('projects').scrollIntoView()">Explore My Work</button>
+  </div>
+   </div>
+
+  <img src="https://marketplace.canva.com/EAGYZ_dip8w/2/0/1600w/canva-gray-green-bold-creative-portfolio-presentation-Rx4XBLKvk68.jpg" alt="Profile Image" />
+</section>
+
+<section id="about" class="about">
+ <div class="profile-block">
+    <div class="profile-image-wrapper">
+      <img src="https://imgv3.fotor.com/images/gallery/3D-male-character-portrait-made-by-Fotor-AI-face-generator.jpg" alt="Profile Image" class="profile-image" />
+      <div class="decorative-mark"></div>
+    </div>
+    <div class="story-text">
+      <h2>About Me</h2>
+      <h3> Sathvik V Shetty</h3>
+      <p>Passionate developer with a love for design and problem-solving. </p>
+      <p>Interested in coding as well.</p>
+      <p> Currently studing as a engineering student. </p>
+    </div>
+  </div>
+
+  <h3>Skills </h3>
+  <div class="skills-grid">
+    <div>HTML</div>
+    <div>CSS</div>
+    <div>Java</div>
+    <div>C++</div>
+    <div>C</div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+  <div class="project-card">
+    <h4>Portfolio Website</h4>
+    <p>A responsive personal portfolio built with HTML, CSS.</p>
+    <a href="#">View Project</a>
+  </div>
+  <div class="project-card">
+    <h4>Public Eye</h4>
+    <p>An app where people can complain about poor roads,streetlight issues,other public infrastucture problem which will appear on live map .</p>
+    <a href="#">View Project</a>
+  </div>
+</section>
+
+<section id="achievements" class="achievements">
+  <h2>Achievements</h2>
+  <div class="achievement-card">
+    <div class="color-band"></div>
+    <div>
+      <h4>Hackaton</h4>
+      <p>Got selected to the final round of Hackaton held in our college.</p>
+    </div>
+  </div>
+  <div class="achievement-card">
+    <div class="color-band"></div>
+    <div>
+      <h4>Sip Hackaton </h4>
+      <p>Participated in college level hackaton.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Connect with Me</h2>
+  <div class="contact-container">
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="social-links">
+      <h4>Follow Me</h4>
+      <a href="https://www.linkedin.com/in/sathvik-shetty-a04500354?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+      <a href="https://github.com/sathvikshetty520">GitHub</a>
+      <a href=" https://x.com/SathvikShetty57?t=2-N6G96jV6PAMpC_TjRwMw&s=08">Twitter</a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
